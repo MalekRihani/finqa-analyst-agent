@@ -1,0 +1,5 @@
+data/*.json
+__pycache__/
+.pytest_cache/
+results/agent_eval.jsonl
+.env
