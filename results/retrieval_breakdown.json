@@ -1,0 +1,22 @@
+{
+  "table only": {
+    "n": 706,
+    "recall@5": 0.898
+  },
+  "2+ facts": {
+    "n": 579,
+    "recall@5": 0.611
+  },
+  "text only": {
+    "n": 283,
+    "recall@5": 0.721
+  },
+  "1 fact": {
+    "n": 568,
+    "recall@5": 0.94
+  },
+  "table + text": {
+    "n": 158,
+    "recall@5": 0.316
+  }
+}
